@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-bid-sub-verification
+      name: dsh-bid-sub-verification
+      config: {}

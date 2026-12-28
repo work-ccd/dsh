@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Technical bid verification",
+    "description": "Multi-agent verbatim verification of a technical bid (副标) against a tender document: dual-channel extraction of technical rejection clauses, parallel checks on substantive response, identity/date consistency, staffing, and technical deviations/commitments, followed by mandatory re-adjudication and a 100% coverage audit before a Markdown report. Scoped to the technical bid only; excludes pricing and the commercial bid. Ask for 副标核验 / 技术标核验 or invoke the bid-document-verification skill."
+  }
+}
